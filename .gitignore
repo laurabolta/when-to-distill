@@ -1,0 +1,12 @@
+# data and trained models (downloaded / created by the code, too big for GitHub)
+data/
+outputs/
+*.pt
+*.pth
+# archives, logs and backups
+*.tar.gz
+*.log
+nohup.out
+backup*/
+# python cache
+__pycache__/

@@ -1,0 +1,13 @@
+\begin{tabular}{llrrrr}
+\toprule
+Comparison & Tests & $\Delta$ acc. & $p$ & $\Delta$ PGD & $p$ \\
+\midrule
+B-unl vs B & adding the unlabelled images & +4.6 & 2.3e-27 & +0.8 & 0.523 \\
+A vs B & our original question (order) & +3.8 & 3.0e-17 & -7.7 & 1.6e-10 \\
+A vs C & fine-tuning the teacher first & -0.9 & 0.039 & -5.9 & 8.2e-08 \\
+C vs B-unl & features vs logits & +0.0 & 0.945 & -2.6 & 0.020 \\
+A vs Scratch & pipeline A vs no teacher & +5.7 & 1.3e-32 & -6.6 & 2.5e-08 \\
+B-unl vs Scratch & best student vs no teacher & +6.6 & 5.3e-43 & +1.9 & 0.138 \\
+Teacher vs Scratch & big teacher vs small model & +5.2 & 2.3e-26 & -11.5 & 9.2e-20 \\
+\bottomrule
+\end{tabular}

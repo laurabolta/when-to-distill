@@ -1,0 +1,10 @@
+\begin{tabular}{lcccrr}
+\toprule
+Student & Teacher fine-tuned & Distills & Unlabelled data & Test acc. & PGD $2/255$ \\
+\midrule
+Pipeline A & no & features & yes & 72.9\% & 28.3\% \\
+Control C & yes & features & yes & 74.2\% & 28.4\% \\
+Control B-unl & yes & logits & yes & 75.8\% & 30.4\% \\
+Pipeline B (T=4) & yes & logits & no & 73.0\% & 26.3\% \\
+\bottomrule
+\end{tabular}

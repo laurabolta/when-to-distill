@@ -1,0 +1,15 @@
+\begin{tabular}{lrrrr}
+\toprule
+Model & Params & Labels & Test acc. & PGD $2/255$ \\
+\midrule
+Scratch (10\% labels) & 11.2M & 10\% & 45.4\% & 14.9\% \\
+Scratch & 11.2M & 100\% & 73.5\% & 24.0\% \\
+Pipeline A & 11.2M & 100\% & 79.2\% & 17.4\% \\
+Pipeline B (T=1) & 11.2M & 100\% & 72.3\% & 23.4\% \\
+Pipeline B (T=4) & 11.2M & 100\% & 75.4\% & 25.1\% \\
+Pipeline B (T=20) & 11.2M & 100\% & 77.0\% & 23.9\% \\
+Control C & 11.2M & 100\% & 80.1\% & 23.3\% \\
+Control B-unl & 11.2M & 100\% & 80.1\% & 25.9\% \\
+Teacher (ResNet-50) & 23.5M & 100\% & 78.7\% & 12.5\% \\
+\bottomrule
+\end{tabular}
